@@ -1,11 +1,12 @@
 v0 Target Functionality:
 - Upload student data from registar files
 - Students can register an account with UID, info
-- Directory search works
+- Groups and Houses
 - Users have privileges
 - Admin users can be made
 - RAs can make an account
 - Rotation page for RAs
+- Directory Search works
 
 Basic User Tables <br>
 ```
