@@ -1,10 +1,21 @@
 Basic User Tables
 ```
+students
+    student_id    # Primary Key
+    uid           # Unique
+    last_name
+    first_name
+    middle_name
+    email 
+    birthday
+    
+
 users
+    user_id       # Primary Key
+    student_id    # Foreign Key to students(student_id)
     username
     password
     creation_date
     crypt_version # Idk if we'll need this. But if we need to change versions.
     modified_date
-    
 ```
