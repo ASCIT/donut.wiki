@@ -11,8 +11,8 @@ v0 Target Functionality:
 <h3>Basic User Tables</h3>
 ```
 students
-    student_id    # Primary Key
-    uid           # Unique
+    student_id      # Primary Key
+    uid             # Unique
     last_name
     first_name
     middle_name
@@ -23,8 +23,8 @@ students
     
 
 users
-    student_id    # Primary Key, Foreign Key to students(student_id)
-    username
+    student_id     # Primary Key, Foreign Key to students(student_id)
+    username       # Unique
     password_hash
     creation_date
     modified_date
