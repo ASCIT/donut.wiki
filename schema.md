@@ -24,10 +24,11 @@ CREATE TABLE students (
     UNIQUE KEY uid (uid)
 );
 
-users
-    user_id     # Primary Key, Foreign Key to students(student_id)
+CREATE TABLE users(
+    user_id int(11) NOT NULL  # Primary Key, Foreign Key to students(student_id)
     username       # Unique
     password_hash
     creation_date
     modified_date
+);
 ```
