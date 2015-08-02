@@ -8,7 +8,7 @@ v0 Target Functionality:
 - [ ] Rotation page for RAs
 - [ ] Directory Search works
 
-Basic User Tables <br>
+<h3>Basic User Tables</h3>
 ```
 students
     student_id    # Primary Key
