@@ -12,7 +12,7 @@ v0 Target Functionality:
 ```sql
 CREATE TABLE students (
     student_id int(11) NOT NULL AUTO_INCREMENT, # Primary Key
-    uid int(7) NOT NULL,             # Unique
+    uid int(7) NOT NULL,  # Unique
     last_name varchar(32) NOT NULL, 
     first_name varchar(32) NOT NULL,
     middle_name varchar(32), 
@@ -22,7 +22,7 @@ CREATE TABLE students (
     graduation_year year(4) DEFAULT NULL,  
     PRIMARY KEY (student_id),
     UNIQUE KEY uid (uid)
-)
+);
 
 users
     student_id     # Primary Key, Foreign Key to students(student_id)
