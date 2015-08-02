@@ -17,7 +17,7 @@ CREATE TABLE students (
     first_name varchar(32) NOT NULL,
     middle_name varchar(32), 
     email varchar(64) NOT NULL,
-    birthday ,
+    birthday date DEFAULT NULL,
     entry_year year(4) DEFAULT NULL,
     graduation_year year(4) DEFAULT NULL,  
     PRIMARY KEY (student_id),
