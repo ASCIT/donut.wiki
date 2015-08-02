@@ -9,18 +9,19 @@ v0 Target Functionality:
 - [ ] Directory Search works
 
 <h3>Basic User Tables</h3>
-```
-students
-    student_id      # Primary Key
-    uid             # Unique
-    last_name
-    first_name
-    middle_name
-    email 
-    birthday
-    entry_year
-    graduation_year  
-    
+```sql
+CREATE TABLE 'students' (
+    'student_id' int(11) NOT NULL AUTO_INCREMENT, # Primary Key
+    'uid' int(7) NOT NULL,             # Unique
+    last_name , 
+    first_name ,
+    middle_name , 
+    email ,
+    birthday ,
+    entry_year ,
+    graduation_year ,  
+    PRIMARY KEY ('student_id'),
+)
 
 users
     student_id     # Primary Key, Foreign Key to students(student_id)
