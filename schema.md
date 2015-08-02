@@ -25,8 +25,7 @@ students
 users
     student_id    # Primary Key, Foreign Key to students(student_id)
     username
-    password
+    password_hash
     creation_date
-    crypt_version # Idk if we'll need this. But if we need to change versions.
     modified_date
 ```
