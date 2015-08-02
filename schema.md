@@ -11,7 +11,7 @@ v0 Target Functionality:
 <h3>Basic User Tables</h3>
 ```sql
 CREATE TABLE students (
-    student_id int(11) NOT NULL AUTO_INCREMENT, # Primary Key
+    user_id int(11) NOT NULL AUTO_INCREMENT, # Primary Key
     uid int(7) NOT NULL,  # Unique
     last_name varchar(32) NOT NULL, 
     first_name varchar(32) NOT NULL,
@@ -25,7 +25,7 @@ CREATE TABLE students (
 );
 
 users
-    student_id     # Primary Key, Foreign Key to students(student_id)
+    user_id     # Primary Key, Foreign Key to students(student_id)
     username       # Unique
     password_hash
     creation_date
