@@ -1,4 +1,9 @@
-Basic User Tables
+v0 Target Functionality:
+- Upload student data from registar files
+- Students can register an account with UID, info
+- 
+
+Basic User Tables <br>
 ```
 students
     student_id    # Primary Key
