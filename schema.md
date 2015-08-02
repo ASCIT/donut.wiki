@@ -18,6 +18,8 @@ students
     middle_name
     email 
     birthday
+    entry_year
+    graduation_year  
     
 
 users
