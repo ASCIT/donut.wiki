@@ -10,17 +10,18 @@ v0 Target Functionality:
 
 <h3>Basic User Tables</h3>
 ```sql
-CREATE TABLE 'students' (
-    'student_id' int(11) NOT NULL AUTO_INCREMENT, # Primary Key
-    'uid' int(7) NOT NULL,             # Unique
-    last_name , 
-    first_name ,
-    middle_name , 
-    email ,
+CREATE TABLE students (
+    student_id int(11) NOT NULL AUTO_INCREMENT, # Primary Key
+    uid int(7) NOT NULL,             # Unique
+    last_name varchar(32) NOT NULL, 
+    first_name varchar(32) NOT NULL,
+    middle_name varchar(32), 
+    email varchar(64) NOT NULL,
     birthday ,
-    entry_year ,
-    graduation_year ,  
-    PRIMARY KEY ('student_id'),
+    entry_year year(4) DEFAULT NULL,
+    graduation_year year(4) DEFAULT NULL,  
+    PRIMARY KEY (student_id),
+    UNIQUE KEY uid (uid)
 )
 
 users
