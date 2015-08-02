@@ -23,8 +23,7 @@ students
     
 
 users
-    user_id       # Primary Key
-    student_id    # Foreign Key to students(student_id)
+    student_id    # Primary Key, Foreign Key to students(student_id)
     username
     password
     creation_date
