@@ -26,7 +26,7 @@ CREATE TABLE members (
 );
 
 CREATE TABLE users(
-    user_id int(11) NOT NULL,  # Primary Key, Foreign Key to students(student_id),
+    member_id int(11) NOT NULL,  # Primary Key, Foreign Key to students(student_id),
     username varchar(32) NOT NULL,      # Unique
     creation_date datetime DEFAULT CURRENT_TIMESTAMP,
     last_login datetime DEFAULT NULL,
@@ -34,7 +34,7 @@ CREATE TABLE users(
     password_reset_key char(32) DEFAULT NULL,
     password_reset_expiration datetime DEFAULT NULL,
     PRIMARY KEY (user_id),
-    FOREIGN KEY (user_id) REFERENCES members(member_id),
+    FOREIGN KEY (member_id) REFERENCES members(member_id),
     UNIQUE KEY username (username)
 );
 ```
