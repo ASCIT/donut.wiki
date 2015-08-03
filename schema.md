@@ -33,7 +33,7 @@ CREATE TABLE users(
     password_hash varchar(255) NOT NULL,
     password_reset_key char(32) DEFAULT NULL,
     password_reset_expiration datetime DEFAULT NULL,
-    PRIMARY KEY (user_id),
+    PRIMARY KEY (member_id),
     FOREIGN KEY (member_id) REFERENCES members(member_id),
     UNIQUE KEY username (username)
 );
