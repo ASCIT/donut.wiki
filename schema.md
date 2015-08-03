@@ -26,12 +26,12 @@ CREATE TABLE students (
 );
 
 CREATE TABLE users(
-    student_id int(11) NOT NULL  # Primary Key, Foreign Key to students(student_id)
+    user_id int(11) NOT NULL  # Primary Key, Foreign Key to students(student_id)
     username       # Unique
     password_hash
     creation_date
     modified_date
     PRIMARY KEY (student_id)
-    FOREIGN KEY (student_id) REFERENCES students(student_id)
+    FOREIGN KEY (user_id) REFERENCES students(student_id)
 );
 ```
