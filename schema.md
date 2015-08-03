@@ -32,6 +32,6 @@ CREATE TABLE users(
     creation_date
     modified_date
     PRIMARY KEY (student_id)
-    FOREIGN KEY (studentrid) REFERENCES students(student_id)
+    FOREIGN KEY (student_id) REFERENCES students(student_id)
 );
 ```
