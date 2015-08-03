@@ -11,8 +11,8 @@ v0 Target Functionality:
 
 <h3>Basic User Tables</h3>
 ```sql
-CREATE TABLE students (
-    student_id int(11) NOT NULL AUTO_INCREMENT, # Primary Key
+CREATE TABLE members (
+    member_id int(11) NOT NULL AUTO_INCREMENT, # Primary Key
     uid CHAR(7) NOT NULL,  # Unique
     last_name varchar(255) NOT NULL, 
     first_name varchar(255) NOT NULL,
@@ -21,7 +21,7 @@ CREATE TABLE students (
     birthday date DEFAULT NULL,
     entry_year year(4) DEFAULT NULL,
     graduation_year year(4) DEFAULT NULL,  
-    PRIMARY KEY (student_id),
+    PRIMARY KEY (member_id),
     UNIQUE KEY uid (uid)
 );
 
@@ -34,7 +34,7 @@ CREATE TABLE users(
     password_reset_key char(32) DEFAULT NULL,
     password_reset_expiration datetime DEFAULT NULL,
     PRIMARY KEY (user_id),
-    FOREIGN KEY (user_id) REFERENCES students(student_id),
+    FOREIGN KEY (user_id) REFERENCES members(member_id),
     UNIQUE KEY username (username)
 );
 ```
