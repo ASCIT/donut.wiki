@@ -31,7 +31,7 @@ CREATE TABLE users(
     password_hash
     creation_date
     modified_date
-    PRIMARY KEY (student_id)
+    PRIMARY KEY (user_id)
     FOREIGN KEY (user_id) REFERENCES students(student_id)
 );
 ```
