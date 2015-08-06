@@ -48,7 +48,8 @@ CREATE TABLE houses(
 );
 
 CREATE TABLE house_membership(
-    house_id 
-    member_id
+    house_id INT(11) NOT NULL 
+    member_id INT(11) NOT NULL
+    membership_type VARCHAR(32) NOT NULL
 );
 ```
