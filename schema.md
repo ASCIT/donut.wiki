@@ -38,3 +38,17 @@ CREATE TABLE users(
     UNIQUE KEY username (username)
 );
 ```
+
+<h3>Houses</h3>
+```sql
+CREATE TABLE houses(
+    house_id INT(11) NOT NULL,
+    house_name VARCHAR(32) NOT NULL,
+    PRIMARY KEY (house_id)
+);
+
+CREATE TABLE house_membership(
+    house_id 
+    member_id
+);
+```
