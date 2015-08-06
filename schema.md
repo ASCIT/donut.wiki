@@ -53,6 +53,6 @@ CREATE TABLE house_membership(
     membership_type ENUM('Full Member', 'Social Member', 'Associate Member', 
                          'Resident Associate', 'Faculty Associate') NOT NULL,
     FOREIGN KEY (house_id) REFERENCES houses(house_id),
-    FOREIGN KEY (member_id) REFERENCES members(member_id),
+    FOREIGN KEY (member_id) REFERENCES members(member_id)
 );
 ```
