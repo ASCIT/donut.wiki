@@ -1,4 +1,4 @@
-v0 Target Functionality:
+v0.1 Target Functionality:
 - [ ] Upload student data from registar files
 - [ ] Students can register an account with UID, info
 - [ ] Groups and Houses
