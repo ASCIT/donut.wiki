@@ -8,6 +8,11 @@ v0.1.0 Target Functionality:
 - [ ] RAs can make an account
 - [ ] Rotation page for RAs
 
+<h3>Registrar Upload script specifications</h3>
+- ```import_registrar.py ascit_2015.txt```
+- [ ] Insert new members (UID doesn't exist in db)
+- [ ] Update old members (UID does exist in db)
+
 
 <h3>Basic User Tables</h3>
 ```sql
