@@ -9,9 +9,12 @@ v0.1.0 Target Functionality:
 - [ ] Rotation page for RAs
 
 <h3>Registrar Upload script specifications</h3>
-- ```import_registrar.py ascit_2015.txt```
+- ```upload_registrar.py ascit_2015.txt```
 - [ ] Insert new members (UID doesn't exist in db)
 - [ ] Update old members (UID does exist in db)
+
+<h3>Housing Upload script specifications</h3>
+- ```upload_housing.py housing_2015.txt```
 
 
 <h3>Basic User Tables</h3>
