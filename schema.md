@@ -21,14 +21,19 @@ v0.1.0 Target Functionality:
 ```sql
 CREATE TABLE members (
     member_id int(11) NOT NULL AUTO_INCREMENT, # Primary Key
-    uid CHAR(7) NOT NULL,  # Unique
+    uid char(7) NOT NULL,  # Unique
     last_name varchar(255) NOT NULL, 
     first_name varchar(255) NOT NULL,
     middle_name varchar(255), 
     email varchar(255) NOT NULL,
     birthday date DEFAULT NULL,
     entry_year year(4) DEFAULT NULL,
-    graduation_year year(4) DEFAULT NULL,  
+    graduation_year year(4) DEFAULT NULL,
+    msc smallint(6) DEFAULT NULL,
+    room_num smallint(6) DEFAULT NULL,
+    major varchar(16) DEFAULT NULL,
+    major2 varchar(16) DEFAULT NULL,
+    phone varchar(64) DEFAULT NULL,  
     PRIMARY KEY (member_id),
     UNIQUE KEY uid (uid)
 );
