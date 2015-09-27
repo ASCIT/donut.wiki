@@ -58,7 +58,7 @@ DROP TABLE IF EXISTS users;
 CREATE TABLE users(
     member_id int(11) NOT NULL,  -- Primary Key, Foreign Key to students(student_id),
     username varchar(32) NOT NULL,    -- Unique
-    creation_date datetime DEFAULT CURRENT_TIMESTAMP,
+    creation_date datetime DEFAULT NOW(),
     last_login datetime DEFAULT NULL,
     password_hash varchar(255) NOT NULL,
     password_reset_key char(32) DEFAULT NULL,
