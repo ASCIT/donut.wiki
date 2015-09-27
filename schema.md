@@ -10,8 +10,12 @@ v0.1.0 Target Functionality:
 
 <h3>Registrar Upload script specifications</h3>
 - ```upload_registrar.py ascit_2015.txt```
+- [ ] Be able to work on the same file twice
 - [ ] Insert new members (UID doesn't exist in db)
 - [ ] Update old members (UID does exist in db)
+- [ ] Handle case of person without UID (Probably should report this to stdout.)
+- [ ] Initially test on sample data (Feel free to add fake test cases)
+- [ ] Test on Fall 2015 data. (DO NOT COMMIT actual data to git)
 
 <h3>Housing Upload script specifications</h3>
 - ```upload_housing.py housing_2015.txt```
