@@ -1,3 +1,7 @@
+Note: I will probably delete this page after moving stuff into pull requests.
+(Maybe I'll rename it something else, since it maybe not be a bad idea to
+sketch specifications on the wiki before moving it to a pull request).
+
 v0.1.0 Target Functionality:
 - [ ] Upload student data from registar files
 - [ ] Students can register an account with UID, info
