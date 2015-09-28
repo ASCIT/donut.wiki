@@ -17,6 +17,7 @@ v0.1.0 Target Functionality:
       And other null cases. (See schema to check which columns are NOT NULL).
 - [ ] Make the script easy to modify (since the schema is not set in stone)
 - [ ] Give option to load to test db
+- [ ] Write test script for upload script
 - [ ] Initially test on sample data (Feel free to add fake test cases)
 - [ ] Test on Fall 2015 data. (DO NOT COMMIT actual data to git)
 
