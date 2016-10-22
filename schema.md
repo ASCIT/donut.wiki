@@ -36,7 +36,7 @@ CREATE TABLE house_membership(
 ```
 
 Reng's Version
-```
+```sql
 CREATE TABLE members (
     user_id            INT(11)     NOT NULL AUTO_INCREMENT,
     uid                INT(7)      NOT NULL, 
