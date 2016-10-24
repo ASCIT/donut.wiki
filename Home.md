@@ -4,7 +4,7 @@ Welcome to the donut-python wiki! This internal (not-so-internal) wiki is intend
 
 ## Getting Started
 We provide applications and services on behalf of Caltech's undergraduate student body via online services. Our stack is Python/Flask and MariaDB. Donut will be hosted on an Amazon AWS instance. Ultimately this means you need to know the languages Python and SQL. These languages were chosen because they are universally taught (CS1, CS121) and won't be disappearing in the near future.
-* [Onboarding - new Devteam members start here]()
+* [Onboarding - new Devteam members start here](Onboarding)
 * [Local environment - how to work on your computer]()
 * [Dev environment - how to work on the server]()
 
