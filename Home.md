@@ -5,7 +5,7 @@ Welcome to the donut-python wiki! This internal (not-so-internal) wiki is intend
 ## Getting Started
 Donut elevator pitch: We provide applications and services on behalf of Caltech's undergraduate student body via online services.
 * [Onboarding - new Devteam members start here](Onboarding)
-* Local environment - how to work on your computer
+* [Local environment - how to work on your computer](Local Development)
 * [Dev environment - how to work on the server](https://github.com/ASCIT/donut)
 
 ## Infrastructure
