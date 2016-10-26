@@ -7,6 +7,6 @@ Our stack is Python/Flask and MariaDB. Donut will be hosted on an Amazon AWS ins
 Some terminology, Donut refers to the production site and Bagel refers to projects within Donut.
 
 ## New Accounts and Privileges
- * Create accounts on the server (what commands?)
+ * Create accounts on the server and gain ssh access (what commands?)
  * Add new members to certain tables (which tables?)
  * etc.
