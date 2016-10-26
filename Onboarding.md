@@ -2,7 +2,7 @@
 
 ## "What is Donut?" - Rahul
 
-Our stack is Python/Flask and MariaDB. Donut will be hosted on an Amazon AWS instance. Ultimately this means you need to know the languages Python and SQL. These languages were chosen because they are universally taught (CS1, CS121) and won't be disappearing in the near future.
+Our stack is Python/Flask and MariaDB. This means you need to know the languages Python, SQL, HTML, CSS, and JS. These languages were chosen because they are universally taught (CS1, CS121) and won't be disappearing in the near future. Donut will be hosted on an Amazon AWS instance. 
 
 Some terminology, Donut refers to the production site and Bagel refers to projects within Donut.
 
