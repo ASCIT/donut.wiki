@@ -26,7 +26,7 @@ This section includes technical details about the service and how to maintain it
  * Room Reservation
  * Directory
  * Marketplace
- * Surveys
+ * Surveys + voting
  * ASCIT Documentation + Links
  * dbal-ticker
 
