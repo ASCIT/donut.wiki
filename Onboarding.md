@@ -18,4 +18,7 @@ usermod -a -G devteam rengrenghello
  * etc.
 
 ## New Accounts and Privileges - for new member
- * Gain ssh access
+ * ssh into the server with the correct hostname
+```
+ssh rengrenghello@ec2-54-218-249-48.us-west-2.compute.amazonaws.com
+```
