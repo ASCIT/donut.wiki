@@ -13,7 +13,6 @@ useradd rengrenghello
 passwd rengrenghello
 usermod -a -G devteam rengrenghello
 ```
- * and give ssh access (what commands?)
  * Add new members to certain tables (which tables?)
  * etc.
 
