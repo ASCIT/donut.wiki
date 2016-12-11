@@ -6,7 +6,7 @@ Our stack is Python/Flask and MariaDB. This means you need to know the languages
 
 Some terminology, Donut refers to the production site and Bagel refers to projects within Donut.
 
-## New Accounts and Privileges - for lead
+## New Accounts and Privileges - for devlead
  * Create an account on the server, set a temporary password, add to usergroups (gives privileges)
 ```bash
 useradd rengrenghello
