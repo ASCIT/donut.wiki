@@ -8,4 +8,4 @@ The Amazon AWS EC2 instance for donut is used for the site rewrite. The account 
 # Routine Task
 * Obtain the donut email and AWS account credentials from the previous devteam lead.
 * On Donut Email, transfer 2-Factor Authentication to new lead.
-* On AWS account, add a new credit card for payment and delete the old one. ASCIT reimburses this every year.
+* On AWS account, add a new credit card for payment and delete the old one. ASCIT will reimburse the charges.
