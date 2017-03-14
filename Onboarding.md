@@ -14,7 +14,7 @@ passwd rengrenghello
 usermod -a -G devteam rengrenghello
 ```
  * Add new members to certain tables (which tables?)
- * etc.
+ * Add new members to the ASCIT organization on github
 
 ## New Accounts and Privileges - for new member
  * ssh into the server with the correct hostname
