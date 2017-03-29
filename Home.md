@@ -10,7 +10,7 @@ Donut elevator pitch: We provide applications and services on behalf of Caltech'
 ## Infrastructure
 * [Server (Amazon AWS)](AWS Server)
 * Server (The thing sitting in Avery Computer Room)
-* Database - [Schema](schema)
+* [Database](Database) - [Schema](schema)
 * User Accounts
 * Masquerading
 
