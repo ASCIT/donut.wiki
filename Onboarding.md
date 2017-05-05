@@ -1,6 +1,6 @@
 > "Donuts, what are they? What are donuts? Are they just a misinterpretation of a bagel? What are bagels? Why the hole? You see, someone must have put the hole there for a reason. Was it so they could make a kebab? So they could stick sticks through and make donut kebabs?" - Rahul Bachal
 
-## "What is Donut?" - Rahul
+## "What is Donut?"
 
 Our stack is Python/Flask and MariaDB. This means you need to know Python, SQL, HTML, CSS, and JS. These languages were chosen because they are universally taught (CS1, CS121) and won't be disappearing in the near future. Donut is hosted on an Amazon AWS instance. 
 
@@ -13,7 +13,8 @@ useradd rengrenghello
 passwd rengrenghello
 usermod -a -G devteam rengrenghello
 ```
- * Add new members to certain tables (which tables?)
+ * Add new members to devteam groups in the donut database. Only need to add into group 16 (current admins) and it will cascade and add them to the other relevant groups.
+   * Log in to database. `INSERT INTO group_members_src VALUES (10135, 16);
  * Add new members to the ASCIT organization on github
 
 ## New Accounts and Privileges - for new member
