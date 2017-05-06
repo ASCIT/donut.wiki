@@ -2,7 +2,9 @@
 
 ## "What is Donut?"
 
-For the Donut site rewrite, our stack is Python/Flask and MariaDB. This means you need to know Python, SQL, HTML, CSS, and JS. These languages were chosen because they are universally taught (CS1, CS121) and won't be disappearing in the near future. Donut is hosted on an Amazon AWS instance. 
+Donut Rewrite Site: Our stack is Python/Flask and MariaDB. This means you need to know Python, SQL, HTML, CSS, and JS. These languages were chosen because they are universally taught (CS1, CS121) and won't be disappearing in the near future. Donut is hosted on an Amazon AWS instance. 
+
+Donut Legacy Site: Our stack is a PHP backend with a PostgreSQL database. A majority of scripting is in Perl, with a smaller amount in Python and bash.
 
 Some terminology, Donut refers to the production site and Bagel refers to projects within Donut.
 
