@@ -1,6 +1,6 @@
 # Donut: Official Website of ASCIT
 
-Welcome to the donut-python wiki! This internal (not-so-internal) wiki is intended to document all the services of Donut, so future devteam members can understand, develop, and maintain  Donut. Our main philosophy should be to keep Donut **maintainable** and developable by future members. It's such a pain as it is now. As such, the technologies used should be simple and universally known (\*cough\* Perl) now and into the forseeable future.
+Welcome to the donut-python wiki! This internal (not-so-internal) wiki is intended to document all the services of Donut, so future devteam members can understand, develop, and maintain  Donut. Our philosophy is to keep Donut **maintainable** and developable by future members. It's such a pain as it is now. The technologies used should be simple and universally known (\*cough\* Perl) now and into the forseeable future.
 
 ## Getting Started
 Donut elevator pitch: We provide applications and services on behalf of Caltech's undergraduate student body via online services.
