@@ -9,10 +9,11 @@ Donut Legacy Site: Our stack is a PHP backend with a PostgreSQL database. A majo
 Some terminology, Donut refers to the production site and Bagel refers to projects within Donut.
 
 ## New Accounts and Privileges - for devlead
+ * Add new member to Github ASCIT organization
+ * Add new member to Asana ASCIT organization
  * Create an account on the server, set a temporary password, add to usergroups (gives privileges)
 ```bash
-useradd rengrenghello
-passwd rengrenghello
+adduser rengrenghello
 usermod -a -G devteam rengrenghello
 ```
  * Add new members to devteam groups in the donut database. Only need to add into group 16 (current admins) and it will cascade and add them to the other relevant groups.
