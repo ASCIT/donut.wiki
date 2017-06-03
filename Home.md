@@ -15,6 +15,7 @@ Donut elevator pitch: We provide applications and services on behalf of Caltech'
 * [Database](Database)
 * User Accounts
 * Masquerading
+* [RestAPI](RestAPI)
 
 ## Services and Applications
 This section includes technical details about the service and how to maintain it (scripts and such).
