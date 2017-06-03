@@ -13,6 +13,6 @@ http://localhost:9001/1/members/  Returns a JSON of all members:
 
 If we want to look at a particular member, we find their id for example:
 
-http://localhost:9001/1/members/1/ Will give you a page with just the following as text:
+http://localhost:9001/1/members/1/ Will give you a page with just member with ID 1:
 
 {"first_name": "Rahul", "last_name": "Bachal", "user_id": 1, "uid": "1957722", "entry_year": null, "graduation_year": null, "email": " rbachal@caltech.edu"}
