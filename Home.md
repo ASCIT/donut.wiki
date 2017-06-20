@@ -27,7 +27,7 @@ This section includes technical details about the service and how to maintain it
  * Newsgroups - aka email
  * Room Reservation
  * Directory
- * Marketplace
+ * [Marketplace] (Marketplace)
  * Surveys + voting
  * ASCIT Documentation + Links
  * dbal-ticker
