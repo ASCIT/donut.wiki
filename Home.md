@@ -10,7 +10,7 @@ Donut elevator pitch: We provide applications and services on behalf of Caltech'
 * [Dev environment - how to work on the server](https://github.com/ASCIT/donut)
 
 ## Infrastructure
-* [Server (Amazon AWS)](AWS Server)
+* [Server (Amazon AWS)](AWS-Server)
 * Server (The thing sitting in Avery Computer Room)
 * [Database](Database)
 * User Accounts
