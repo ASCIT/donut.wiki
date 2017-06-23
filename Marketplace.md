@@ -13,20 +13,23 @@ The new Donut Marketplace will function much like the current one, but it will b
  * Integration with online payment APIs to smooth the process of buying an item
  * Possibly adding the option to put items up for bidding on, instead of just buying directly
 
-## SQL item table (shamelessly copy-pasted from the old donut site)
+## SQL tables (shamelessly copied from the current marketplace.sql)
+### marketplace_items
 |Key|Type|Comments|
 |---|----|--------|
-|item_id | int | Unique item ID|
-|cat_id | int | Unique category ID|
+|item_id | int | Unique item ID (also a PRIMARY KEY)|
+|cat_id | int | Unique category ID (also a FOREIGN KEY to marketplace_categories)|
+|user_id | int | Which user? (FK to users)|
 |item_title | string | Title of item|
 |item_details | string | Details of item|
 |item_images | string array | Array of links to images|
 |item_condition | string | Condition of item, from Poor to New (or can be blank)|
-|item_price | string | Price of item|
+|item_price | numeric(6, 2) | Price of item, in dollars and cents, max 999999.99|
 |item_timestamp | int | Time posted; UNIX timestamp|
 |item_active | boolean | Whether or not the item is active|
-|user_id | int | All we need is the id, since from there we can look up the user's name and email using the REST API|
-|textbook_id | int | If it's a textbook, which one?|
+|textbook_id | int | If it's a textbook, which one? (FK to marketplace_textbooks)|
+|textbook_isbn | string | Depends on version and so is not stored in the textbook table|
+|textbook_version | string | Which version?|
 
 Additional rows, if we decide to implement bidding:
 
@@ -34,3 +37,26 @@ Additional rows, if we decide to implement bidding:
 |---|----|--------|
 |item_bidding | boolean | Whether or not the item is up for bidding|
 |time_left | int | How much longer before the bidding ends|
+
+
+### marketplace_textbooks
+|Key|Type|Comments|
+|---|----|--------|
+|textbook_id | int | Which textbook? (PK)|
+|textbook_title | string | Name of the textbook|
+|textbook_author | string | Author or authors|
+
+### marketplace_categories
+|Key|Type|Comments|
+|---|----|--------|
+|cat_id | int | Which category? (PK)|
+|cat_title | string | Name of the category|
+|cat_active | bool | Whether or not the category is currently active|
+|cat_order | int | Where does it go in the order of categories?|
+
+### marketplace_images
+|Key|Type|Comments|
+|---|----|--------|
+|img_id | int | Which image belonging to the item is it? (PK)|
+|item_id | int | To which item do the images belong? (FK to marketplace_items)|
+|img_link | string | URL of the image, probably on imgur unless we change our hosting too|
