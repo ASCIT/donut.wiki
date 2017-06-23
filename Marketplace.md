@@ -1,4 +1,4 @@
-The new Donut Marketplace will function much like the current one, but it will be written in Python and Flask.
+The new Donut Marketplace will function much like the current one, but it will be written in Python and Flask.  Also it looks like I'll need to implement a REST API in order to fit the general theme of the new site.
 
 ## Functionality
 
