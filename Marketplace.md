@@ -1,4 +1,4 @@
-The new Donut Marketplace will function much like the current one, but it will be written in Python and Flask.  Also it looks like I'll need to implement a REST API in order to fit the general theme of the new site.
+The new Donut Marketplace will function much like the current one, but it will be written in Python and Flask (and probably a little bit of JavaScript).
 
 ## Functionality
 
@@ -12,6 +12,7 @@ The new Donut Marketplace will function much like the current one, but it will b
  * Chat-like thing between buyer and seller that can also easily take down the item when the buyer buys it
  * Integration with online payment APIs to smooth the process of buying an item
  * Possibly adding the option to put items up for bidding on, instead of just buying directly
+ * Results or autocomplete options being displayed as the user types into the search box
 
 ## SQL tables (shamelessly copied from the current marketplace.sql)
 ### marketplace_items
