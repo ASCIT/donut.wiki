@@ -28,8 +28,8 @@ The new Donut Marketplace will function much like the current one, but it will b
 |item_timestamp | int | Time posted; UNIX timestamp|
 |item_active | boolean | Whether or not the item is active|
 |textbook_id | int | If it's a textbook, which one? (FK to marketplace_textbooks)|
+|textbook_edition | string | Which edition?|
 |textbook_isbn | string | Depends on version and so is not stored in the textbook table|
-|textbook_version | string | Which version?|
 
 Additional rows, if we decide to implement bidding:
 
