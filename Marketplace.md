@@ -23,7 +23,6 @@ The new Donut Marketplace will function much like the current one, but it will b
 |user_id | int | Which user? (FK to users)|
 |item_title | string | Title of item|
 |item_details | string | Details of item|
-|item_images | string array | Array of links to images|
 |item_condition | string | Condition of item, from Poor to New (or can be blank)|
 |item_price | numeric(6, 2) | Price of item, in dollars and cents, max 999999.99|
 |item_timestamp | int | Time posted; UNIX timestamp|
