@@ -20,7 +20,7 @@ The new Donut Marketplace will function much like the current one, but it will b
 |---|----|--------|
 |item_id | int | Unique item ID (also a PRIMARY KEY)|
 |cat_id | int | Unique category ID (also a FOREIGN KEY to marketplace_categories)|
-|user_id | int | Which user? (FK to users)|
+|user_id | int | Which user? (FK to members)|
 |item_title | string | Title of item|
 |item_details | string | Details of item|
 |item_condition | string | Condition of item, from Poor to New (or can be blank)|
