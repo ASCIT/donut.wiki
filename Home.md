@@ -9,6 +9,11 @@ Donut elevator pitch: We provide applications and services on behalf of Caltech'
 * [Onboarding - new Devteam members start here](Onboarding)
 * [Dev environment - how to work on the server](https://github.com/ASCIT/donut)
 
+## Style Guides
+* [Python](style-python)
+* [Javascript](style-js)
+* [SQL](style-sql)
+
 ## Infrastructure
 * [Server (Amazon AWS)](AWS-Server)
 * Server (The physical box sitting in a secret location on campus)
