@@ -10,7 +10,7 @@ Donut elevator pitch: We provide applications and services on behalf of Caltech'
 * [Dev environment - how to work on the server](https://github.com/ASCIT/donut)
 
 ## Style Guides
-* [Python](style-python)
+* [Python](https://github.com/google/yapf)
 * [Javascript](style-js)
 * [SQL](style-sql)
 
