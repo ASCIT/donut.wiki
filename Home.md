@@ -12,7 +12,7 @@ Donut elevator pitch: We provide applications and services on behalf of Caltech'
 ## Style Guides
 * [Python](Python-Style-Guide)
 * [Javascript](style-js)
-* [SQL](Donut-SQL-Conventions)
+* [SQL](SQL-Conventions)
 
 ## Infrastructure
 * [Server (Amazon AWS)](AWS-Server)
