@@ -1,7 +1,7 @@
 # DDL
 ## Enums
 - Use Python 3 enums in backend, populate with Python script if necessary
-- Prefer: integer SQL vs SQL string enum??
+- Use `VARCHAR` and back with string `enum`
 
 # Creating SQL statements
 - TODO
