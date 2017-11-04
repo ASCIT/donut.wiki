@@ -17,7 +17,7 @@ adduser rengrenghello
 usermod -a -G devteam rengrenghello
 ```
  * Add new members to devteam groups in the donut database. Only need to add into group 16 (current admins) and it will cascade and add them to the other relevant groups.
-   * Log in to database. `INSERT INTO group_members_src VALUES (10135, 16);
+   * Log in to database. `INSERT INTO group_members_src VALUES (10135, 16);`
  * Add new members to the ASCIT organization on github
 
 ## New Accounts and Privileges - for new member
