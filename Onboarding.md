@@ -11,7 +11,7 @@ Some terminology, Donut refers to the production site and Bagel refers to projec
 ## New Accounts and Privileges - for devlead
  * Add new member to Github ASCIT organization
  * Add new member to Asana ASCIT organization
- * Old Server Onboarding
+ * Old Server Privileges
    * Create an account on the server, set a temporary password, add to usergroups (gives privileges)
 ```bash
 adduser rengrenghello
