@@ -29,6 +29,7 @@ Some terminology, **Donut** refers to the production site and **Bagel** refers t
     * Go to donut.caltech.edu, click on Newsgroups, choose Devteam, Submit an Application. The newsgroup administrator should accept the application.
 
 ## New Accounts and Privileges - Donut Rewrite
+ * Set up your dev environment: https://github.com/ASCIT/donut
  * ssh into the server with the correct hostname
 ```
 ssh rengrenghello@ec2-54-218-249-48.us-west-2.compute.amazonaws.com
