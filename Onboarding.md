@@ -17,10 +17,10 @@ Some terminology, **Donut** refers to the production site and **Bagel** refers t
 
   * Create an account on the server, set a temporary password, add to usergroups (gives privileges). The following is with the fictitious new user `rengrenghello`.
     ```bash
-    adduser rengrenghello
+    sudo adduser rengrenghello
     usermod -a -G devteam rengrenghello
     ```
-    * Try logging in at `rengrenghello@donut.caltech.edu`.
+    * Try logging in at `ssh rengrenghello@donut.caltech.edu`.
     * Change your password with the `passwd` command.
   * Add new members to devteam groups in the donut database.
     * Log in to database. `INSERT INTO group_members_src VALUES (inum, 16);`
