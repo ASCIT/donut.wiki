@@ -10,6 +10,8 @@ sets up Flask's application context, and sets up the database so functions will 
 It also wraps each test function in a transaction that is rolled back after the function
 completes.
 
+To use the client fixture simply import it and write your function as `test_my_function(client)`.
+
 ## Database
 The client fixture above is set up to use the test database. <br/> Changes to the test database
 should be made in a separate PR, like [this](https://github.com/ASCIT/donut/pull/52)
