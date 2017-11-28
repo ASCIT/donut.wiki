@@ -20,7 +20,8 @@ The current Donut legacy site can be found at donut.caltech.edu. We also have be
 * [Server (Amazon AWS)](AWS-Server)
 * Server (The physical box sitting in a secret location on campus)
 * [Database](Database)
-* User Accounts
+* [Testing](testing)
+* [User Accounts](user-auth)
 * [Masquerading](Masquerading)
 * [RestAPI](RestAPI)
 
