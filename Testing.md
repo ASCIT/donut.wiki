@@ -1,4 +1,3 @@
-# Testing
 We use [pytest](https://docs.pytest.org/en/3.2.2/) as our test framework. <br/>
 `make test` searches for files in the form `test_*.py` and runs functions
 in the form `test_*` <br/>
