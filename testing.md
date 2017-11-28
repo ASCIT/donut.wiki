@@ -1,0 +1,19 @@
+# Testing
+We use [pytest](https://docs.pytest.org/en/3.2.2/) as our test framework. <br/>
+`make test` searches for files in the form `test_*.py` and runs functions
+in the form `test_*` <br/>
+(You can have helper functions not named test).
+
+## Fixtures
+Pytest allows for fixtures that reduce the amount of boilerplate code.
+The [client fixture](https://github.com/ASCIT/donut/blob/master/donut/testing/fixtures.py)
+sets up Flask's application context, and sets up the database so functions will run.
+It also wraps each test function in a transaction that is rolled back after the function
+completes.
+
+## Database
+The client fixture above is set up to use the test database. <br/> Changes to the test database
+should be made in a separate PR, like [this](https://github.com/ASCIT/donut/pull/52)
+
+## Examples
+- [test_core](https://github.com/ASCIT/donut/blob/master/tests/modules/core/test_core.py)
