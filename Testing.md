@@ -16,5 +16,8 @@ To use the client fixture simply import it and write your function as `test_my_f
 The client fixture above is set up to use the test database. <br/> Changes to the test database
 should be made in a separate PR, like [this](https://github.com/ASCIT/donut/pull/52)
 
+## Travis
+We use [Travis](https://docs.travis-ci.com/user/for-beginners/) for continuous integration
+
 ## Examples
 - [test_core](https://github.com/ASCIT/donut/blob/master/tests/modules/core/test_core.py)
