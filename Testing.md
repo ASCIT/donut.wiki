@@ -18,7 +18,8 @@ should be made in a separate PR, like [this](https://github.com/ASCIT/donut/pull
 
 ## Travis
 We use [Travis](https://docs.travis-ci.com/user/for-beginners/) for continuous integration.
-This means that Travis will run a build based on `.travis.yml` (see [here](https://github.com/ASCIT/donut/blob/master/.travis.yml) for each
+This means that Travis will run a build based on `.travis.yml` (see [here])
+(https://github.com/ASCIT/donut/blob/master/.travis.yml) for each
 commit and check that all tests pass. Each time it does this it does a clean build from scratch.
 Currently it installs requirements, sets up the database, runs the linter, and then runs tests.
 If it fails, you will get a red x that will prevent you from merging in the PR. <br/>
