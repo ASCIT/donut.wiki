@@ -4,6 +4,7 @@ The Amazon AWS EC2 instance for donut is used for the site rewrite. The account 
 
 # Notable config settings
 * It is set up in the US West (Oregon) region
+* config notes: https://docs.google.com/document/d/1F_GCZ9r16P6zUqCr9TGYySC8OroARAyeCSLmHnoEyjQ/edit
 
 # Routine Task
 * Obtain the donut email and AWS account credentials from the previous devteam lead.
