@@ -9,7 +9,6 @@ The current Donut legacy site can be found at donut.caltech.edu. We also have be
 ## Getting Started
 
 * [Onboarding - new Devteam members start here](Onboarding)
-* [Dev environment - how to work on the server](https://github.com/ASCIT/donut)
 
 ## Style Guides
 * [Python](Python-Style-Guide)
