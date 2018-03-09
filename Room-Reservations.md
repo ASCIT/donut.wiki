@@ -1,4 +1,5 @@
 Essentially a clone of the legacy service.
+If you want to change the room list, you have to manually insert or delete in the `rooms` table.
 
 ## Functionality
 - Can view a list of SAC rooms that can be reserved
