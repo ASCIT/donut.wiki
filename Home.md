@@ -32,7 +32,7 @@ This section includes technical details about the service and how to maintain it
  * Course Scheduler
  * Course Planner
  * Newsgroups - aka email
- * Room Reservation
+ * [Room Reservations](Room-Reservations)
  * Directory
  * [Marketplace](Marketplace)
  * Surveys + voting
