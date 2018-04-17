@@ -25,5 +25,5 @@ If you want to change the room list, you have to manually insert or delete in th
 |room_id|`INT`|References `rooms.room_id`|
 |user_id|`INT`|References `members.user_id`|
 |reason|`TEXT`|Optional|
-|start_time|`DATETIME`||
+|start_time|`DATETIME`|
 |end_time|`DATETIME`|Form requires `start_time` and `end_time` to be on the same day|
