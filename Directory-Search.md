@@ -1,5 +1,5 @@
 Generally based on the legacy directory search.
-The database is organized much more simply in the rewrite, so that most simple information about users is stored in the `members` table, rather than requiring lots of joins to other tables.
+The database is organized much more simply in the rewrite, so that single pieces of user information are stored in the `members` table, rather than requiring lots of joins to other tables.
 
 ## Functionality
 - Can search by a variety of different query terms
