@@ -33,7 +33,7 @@ This section includes technical details about the service and how to maintain it
  * Course Planner
  * Newsgroups - aka email
  * [Room Reservations](Room-Reservations)
- * Directory
+ * [Directory](Directory-Search)
  * [Marketplace](Marketplace)
  * Surveys + voting
  * ASCIT Documentation + Links
