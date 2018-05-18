@@ -1,7 +1,11 @@
 This is the section of the wiki dedicated to teaching you how to make 
-a simple page with HTML and CSS. Let's start with a blank HTML file. Now, 
-because literally everything on Donut is modular, we need to add the 
-following to include the navbar and head:
+a simple page with HTML and CSS.
+
+# Humble Beginnings
+
+Let's start with a blank HTML file. Now, because literally everything 
+on Donut is modular, we need to add the  following to include the 
+navbar and head:
 
     {% extends "layout.html" %}
     
@@ -32,10 +36,13 @@ Okay, great. You should have something that looks like this now:
         </div>
     {% endblock %}
 
-This is the very minimum that you should have in your HTML file. For this
-example, we're going to make a simple two-column webpage. Let's start by
-wrapping everything in a div implying that the text will be medium in
-size.
+This is the very minimum that you should have in your HTML file.
+
+# A Two-Column Page Example
+
+For this example, we're going to make a simple two-column webpage. 
+Let's start by wrapping everything in a div implying that the text 
+will be medium in size.
 
     {% extends "layout.html" %}
 
