@@ -36,8 +36,6 @@ buttons, etc.
 By default this orange color is what CSS has pre-defined as orange, which is
 `#FFA500`. Hovered links become a darker orange, `#CD6600`. 
 
-If I decide later that this is too much orange, I'll update this.
-
 There are actually other colors on the website. Specifically, `#222` is used
 as the navbar background, `#080808` is used as the navbar border, `#333` is
 used for paragraph text, and, of course, `#FFF` is used for filler and for
