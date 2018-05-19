@@ -1,5 +1,5 @@
-Welcome to the Donut Style Guide (tm). This is here to assist you in formatting
-your HTML so that it conforms to the rest of the website.
+Welcome to the Donut Style Guide™. This is here to assist you in formatting
+your HTML such that it conforms to the rest of the website.
 
 # Important Notes
 
@@ -14,16 +14,29 @@ If you don't do this, your HTML will break on mobile. Nobody wants that.
 
 Also note that all of the CSS is designed to be modular so you can just
 reference multiple classes in a single element to make it how you want it to
-be. For instance:
+be. 
+
+For instance:
 
     <div class="half-float-right medium-text">...</div>
 
-# General Notes
+This makes it easy to format anything you want to include in the body without
+having to code your own classes!
+
+# Color
+
+Orange.
 
 All links are made such that there is an orange color transition -- this is,
 of course, a prominent theme of the website given that Caltech's colors are
 white and orange. This is also true for buttons and, honestly, anything you
-can hover.
+can hover. All borders are also orange. This includes forms, unhovered 
+buttons, etc.
+
+By default this orange color is what CSS has pre-defined as orange, which is
+`#FFA500`. Hovered links become a darker orange, `#CD6600`. 
+
+If I decide later that this is too much orange, I'll update this.
 
 # Buttons
 
@@ -40,23 +53,32 @@ means the first and only child of the body should be a div with the jumbotron
 class. Note that the jumbotron includes several classes that will format forms
 automatically.
 
-If you want to make a page where you have two halves, make use of the .half-
-float-right and .half-float-left classes for your divs:
+If you want to make a page where you have two halves, make use of 
+the `.half-float-right` and `.half-float-left` classes for your divs:
 
     <div class="half-float-left">...</div>
     <div class="half-float-right">...</div>
 
-Note that on mobile in a portrait orientation, this will display the left-half
-on top and the right-half below it.
+Note that on mobile in a portrait orientation, this will display these in
+order as though they have the block display attribute.
+
+If you want to make a page where it is split into thirds, make use of the
+`.triple-float-right`, `.triple-float-center`, and `.triple-float-left`
+classes for your divs:
+
+    <div class="triple-float-left">...</div>
+    <div class="triple-float-center">...</div>
+    <div class="triple-float-right">...</div>
+
+Note that on mobile in a portrait orientation, this will display these in
+order as though they have the block display attribute.
 
 # Fonts and Text
 
 The primary font for Caltech Donut is Google Open Sans, specifically the 300,
 400, and 600 weight variants. If, for any reason, Google stops hosting fonts,
 somebody will need to change this. The title font for the homepage is a custom
-fonttype that is stored directly on the server as donutfont.ttf. If something
-has gone wrong with this, contact Logan Apple at the e-mail addresses given
-at the start of this guide.
+fonttype that is stored directly on the server as donutfont.ttf.
 
 If you want to change the size of your text, there are three options available:
 
