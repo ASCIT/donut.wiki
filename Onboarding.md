@@ -10,7 +10,7 @@ Some terminology, **Donut** refers to the production site and **Bagel** refers t
 
 
 ## General Onboarding
- * Add new member to Github ASCIT organization
+ * Add new member to Github ASCIT organization and the relevant teams
  * Add new member to Asana ASCIT organization
 
 ## New Accounts and Privileges - Donut Legacy
