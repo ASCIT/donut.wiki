@@ -16,7 +16,7 @@ The current Donut legacy site can be found at donut.caltech.edu. We also have be
 * Server (The physical box sitting in a secret location on campus)
 * [Database](Database)
 * [Testing](Testing)
-* [User Accounts](User-Accounts)
+* User Accounts
 * [Masquerading](Masquerading)
 * [RestAPI](RestAPI)
 
