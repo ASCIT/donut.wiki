@@ -15,7 +15,7 @@ Some terminology, **Donut** refers to the production site and **Bagel** refers t
 
 ## New Accounts and Privileges - Donut Legacy
 
-Setup your account on the legacy site by following the README on that repo: [New Accounts and Privileges - Donut Legacy](https://github.com/ASCIT/donut-legacy#new-accounts-and-privileges---donut-legacy)
+Setup your account for the legacy site by following the README on that repo: [New Accounts and Privileges - Donut Legacy](https://github.com/ASCIT/donut-legacy#new-accounts-and-privileges---donut-legacy)
 
 ## New Accounts and Privileges - Donut Rewrite
  * Set up your dev environment: https://github.com/ASCIT/donut#setting-up-your-environment
