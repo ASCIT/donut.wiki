@@ -15,18 +15,7 @@ Some terminology, **Donut** refers to the production site and **Bagel** refers t
 
 ## New Accounts and Privileges - Donut Legacy
 
-  * Create an account on the server, set a temporary password, add to usergroups (gives privileges). The following is with the fictitious new user `rengrenghello`.
-    ```bash
-    sudo adduser rengrenghello
-    usermod -a -G devteam rengrenghello
-    ```
-    * Try logging in at `ssh rengrenghello@donut.caltech.edu`.
-    * Change your password with the `passwd` command.
-  * Add new members to devteam groups in the donut database.
-    * Log in to database. `INSERT INTO group_members_src VALUES (inum, 16);`
-    * Note: Only need to add into group 16 (current admins) and it will cascade and add them to the other relevant groups.
-  * Add new members to newsgroups (devteam mailing list).
-    * Go to donut.caltech.edu, click on Newsgroups, choose Devteam, Submit an Application. The newsgroup administrator should accept the application.
+Setup your account on the legacy site by following the README on that repo: [New Accounts and Privileges - Donut Legacy](https://github.com/ASCIT/donut-legacy#new-accounts-and-privileges---donut-legacy)
 
 ## New Accounts and Privileges - Donut Rewrite
  * Set up your dev environment: https://github.com/ASCIT/donut#setting-up-your-environment
