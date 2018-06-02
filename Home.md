@@ -9,11 +9,7 @@ The current Donut legacy site can be found at donut.caltech.edu. We also have be
 ## Getting Started
 
 * [Onboarding - new Devteam members start here](Onboarding)
-
-## Style Guides
-* [Python](Python-Style-Guide)
-* [Javascript](style-js)
-* [SQL](SQL-Conventions)
+* [Style Guides](Style-Guides)
 
 ## Infrastructure
 * [Server (Amazon AWS)](AWS-Server)
