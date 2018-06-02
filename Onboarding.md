@@ -18,8 +18,12 @@ Some terminology, **Donut** refers to the production site and **Bagel** refers t
 Setup your account and dev environment for the legacy site by following the README on that repo: [New Accounts and Privileges - Donut Legacy](https://github.com/ASCIT/donut-legacy#new-accounts-and-privileges---donut-legacy)
 
 ## New Accounts and Privileges - Donut Rewrite
+ * Similar to the legacy site, create an account on the server, set a temporary password, add to usergroups (gives privileges). The following is with the fictitious new user `rengrenghello`.
+    ```bash
+    sudo adduser rengrenghello
+    usermod -a -G devteam rengrenghello
+    ```
+ * Try logging in using the correct hostname with `ssh rengrenghello@ec2-54-218-249-48.us-west-2.compute.amazonaws.com`.
+ * Change your password with the `passwd` command.
  * Set up your dev environment: https://github.com/ASCIT/donut#setting-up-your-environment
- * ssh into the server with the correct hostname
-```
-ssh rengrenghello@ec2-54-218-249-48.us-west-2.compute.amazonaws.com
-```
+ 
