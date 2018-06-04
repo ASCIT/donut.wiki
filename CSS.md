@@ -69,9 +69,9 @@ If you want to make a page where it is split into thirds, make use of the
 `.triple-float-right`, `.triple-float-center`, and `.triple-float-left`
 classes for your divs:
 
-    <div class="triple-float-left">...</div>
-    <div class="triple-float-center">...</div>
-    <div class="triple-float-right">...</div>
+    <div class="triple-split-left">...</div>
+    <div class="triple-split-center">...</div>
+    <div class="triple-split-right">...</div>
 
 Note that on mobile in a portrait orientation, this will display these in
 order as though they have the block display attribute.
