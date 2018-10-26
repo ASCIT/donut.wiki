@@ -37,6 +37,8 @@ Additional rows, if we decide to implement bidding:
 |---|----|--------|
 |item_bidding | boolean | Whether or not the item is up for bidding|
 |time_left | int | How much longer before the bidding ends|
+|bid_amount | int | The current winning bid amount (and final, if the bidding's over)|
+|bid_winner | int | The user id of the winning bidder (FK to members)|
 
 
 ### marketplace_textbooks
