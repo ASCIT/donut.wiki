@@ -23,7 +23,7 @@ Setup your account and dev environment for the legacy site by following the READ
     sudo adduser rengrenghello
     usermod -a -G devteam rengrenghello
     ```
- * Try logging in using the correct hostname with `ssh rengrenghello@ec2-54-218-249-48.us-west-2.compute.amazonaws.com`.
+ * Try logging in using the correct hostname with `ssh rengrenghello@ec2-35-162-204-135.us-west-2.compute.amazonaws.com`.
  * Change your password with the `passwd` command.
  * Set up your dev environment: https://github.com/ASCIT/donut#setting-up-your-environment
  
