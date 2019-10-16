@@ -23,7 +23,7 @@ The current Donut legacy site can be found at donut.caltech.edu. We also have be
 ## Services and Applications
 This section includes technical details about the service and how to maintain it (scripts and such).
  * ARC Feedback
- * Calendar
+ * [Calendar](Calendar)
  * Course Reviews
  * Course Scheduler
  * Course Planner
