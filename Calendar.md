@@ -7,6 +7,34 @@ This is only loosely based off of the legacy system.
 * Add a calendar as a read-only or editable calendar to your email (based on one's permissions)
 * Search for an event based on the description or name. 
 
+###DB
+
+### calendar_logs
+|Column|Type|Comments|
+|------|----|--------|
+|log_id|`INT`| |
+|user_id|`INT`| |
+|calendar_id|`VARCHAR(25)`||
+|calendar_gmail|`VARCHAR(50)`||
+|user_gmail|`VARCHAR(50)`||
+|acl_id|`VARCHAR(50)`||
+|request_time|`DATETIME`||
+|request_permission|`CHAR(4)`||
+
+
+|Column|Type|Comments|
+|------|----|--------|
+|event_id |`INT`| |
+|user_id|`INT`| Who created this -- may be empty if people makes changes through their own google calendar|
+|calendar_tag |`VARCHAR(25)`|e.g: `Avery`, `Dabney`|
+| google_event_id |`VARCHAR(80)`|Unique id from google calendar API|
+| summary |`TEXT `|Event Name|
+| description |`TEXT `||
+| location |`TEXT `||
+| begin_time |`DATETIME`||
+| end_time |`DATETIME `||
+
+
 ### Linked with Google calendars
 
 In general, the use of donut calendars has been pretty minimal. Due to the popularity of google calendar, it was decided that there would be full google calendar integration. 
