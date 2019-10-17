@@ -1,5 +1,6 @@
 This is only loosely based off of the legacy system. 
 
+If something fails -- it's possible that Google changed their API's. 
 ### Functionality
 
 * Add events 
@@ -12,12 +13,12 @@ This is only loosely based off of the legacy system.
 ### calendar_logs
 |Column|Type|Comments|
 |------|----|--------|
-|log_id|`INT`| |
-|user_id|`INT`| |
-|calendar_id|`VARCHAR(25)`||
-|calendar_gmail|`VARCHAR(50)`||
-|user_gmail|`VARCHAR(50)`||
-|acl_id|`VARCHAR(50)`||
+|log_id|`INT`||
+|user_id|`INT`|Who did what action|
+|calendar_id|`VARCHAR(25)`|Unique id for a calendar from google cal API|
+|calendar_gmail|`VARCHAR(50)`|Unique gmail from google cal API|
+|user_gmail|`VARCHAR(50)`|Who shared this|
+|acl_id|`VARCHAR(50)`|Readonly or editable|
 |request_time|`DATETIME`||
 |request_permission|`CHAR(4)`||
 
