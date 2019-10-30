@@ -1,28 +1,30 @@
 This is only loosely based off of the legacy system. 
 
 If something fails -- it's possible that Google changed their API's. 
+
 ### Functionality
 
-* Add events 
+* Add events
+* Update events
 * Delete events
 * Add a calendar as a read-only or editable calendar to your email (based on one's permissions)
 * Search for an event based on the description or name. 
 
-###DB
+### DB
 
-### calendar_logs
+#### calendar_logs
 |Column|Type|Comments|
 |------|----|--------|
 |log_id|`INT`||
 |user_id|`INT`|Who did what action|
 |calendar_id|`VARCHAR(25)`|Unique id for a calendar from google cal API|
 |calendar_gmail|`VARCHAR(50)`|Unique gmail from google cal API|
-|user_gmail|`VARCHAR(50)`|Who shared this|
-|acl_id|`VARCHAR(50)`|Readonly or editable|
+|user_gmail|`VARCHAR(50)`|Who is shared this|
+|acl_id|`VARCHAR(50)`|The control rule id from google cal API|
 |request_time|`DATETIME`||
-|request_permission|`CHAR(4)`||
+|request_permission|`CHAR(6)`|writer or reader|
 
-
+#### 
 |Column|Type|Comments|
 |------|----|--------|
 |event_id |`INT`| |
@@ -44,5 +46,5 @@ Tags do not exist in google calendars. Instead, there are just separate calendar
 
 Because donut would be requesting large amounts of data from 11 separate calendars, and because this is a very expensive (time-wise) process, donut also has a local version of all the events that are also in the google calendars account. Whenever the calendar page is accessed, donut tried to get events from google calendar api. This operation times out after 3 seconds. Users, however, can manually request a sync from google calendars to our db. 
 
-The calendars in caltech.donut.devteam@gmail.com are owned by a project in the google cloud account for the gmail. 
+The calendars in caltech.donut.devteam@gmail.com are owned by a project in the google cloud account for the Gmail. The password is on the Asana.
 
