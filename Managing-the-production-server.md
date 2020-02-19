@@ -24,4 +24,19 @@ See `donut/config.py` for the username and password.
 # `virtualenv`
 
 The production server uses the virtualenv in `/home/ascit/virtualenvs/donut-py3`.
-To update the `pip` modules, activate the virtualenv by running `. /home/ascit/virtualenvs/donut-py3/bin/activate` in a shell and then run `make update-packages` in the production code directory. 
+To update the `pip` modules, activate the virtualenv by running `. /home/ascit/virtualenvs/donut-py3/bin/activate` in a shell and then run `make update-packages` in the production code directory.
+
+# HTTPS
+
+After years of sending plaintext passwords on legacy Donut, we finally have encryption!
+We are using [Let's Encrypt](https://letsencrypt.org) to get those sweet sweet HTTPS certificates for free.
+HTTPS was set up initially with this command, which obtained a cert and reconfigured Apache automatically:
+```
+sudo certbot --apache -d beta.donut.caltech.edu -m csander@caltech.edu --agree-tos
+```
+The certificates are installed in `/etc/letsencrypt` and the Apache HTTPS config is at `/etc/apache2/sites-available/000-default-le-ssl.conf`.
+The certificate expires every 3 months, and the following command is set up as a `cron` job to renew it:
+```
+sudo certbot renew --post-hook 'service apache2 restart'
+```
+We should probably register it with a different email address when I'm no longer on devteam just in case the renewal script fails.
