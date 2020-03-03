@@ -42,9 +42,9 @@ If something fails -- it's possible that Google changed their API's.
 
 In general, the use of donut calendars has been pretty minimal. Due to the popularity of google calendar, it was decided that there would be full google calendar integration. 
 
-Tags do not exist in google calendars. Instead, there are just separate calendars. There are currently 11 calendars -- add more will require generating a new calendar using google calendar's api, and hardcoding them in the backend. 
+Tags do not exist in google calendars. Instead, there are just separate calendars. There are currently 12 calendars -- add more will require generating a new calendar using google calendar's api, and hardcoding them in the backend. 
 
-Because donut would be requesting large amounts of data from 11 separate calendars, and because this is a very expensive (time-wise) process, donut also has a local version of all the events that are also in the google calendars account. Whenever the calendar page is accessed, donut tried to get events from google calendar api. This operation times out after 3 seconds. Users, however, can manually request a sync from google calendars to our db. 
+Because donut would be requesting large amounts of data from 12 separate calendars, and because this is a very expensive (time-wise) process, donut also has a local version of all the events that are also in the google calendars account. Whenever the calendar page is accessed, donut directly get information from donut's DB. Users can also manually request a sync from google calendars to our db. The issue here is that google calendar throttles us if we have too many requests at the same time, and there's some type of exponential backoff :')
 
 The calendars in caltech.donut.devteam@gmail.com are owned by a project in the google cloud account for the Gmail. The password is on the Asana.
 
