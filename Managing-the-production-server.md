@@ -45,7 +45,7 @@ We should probably register it with a different email address when I'm no longer
 
 Hopefully this should never have to be done a second time, but just in case...
 
-1. Set up the tables in the prod DB. This requires removing the `donut_test` lines in `sql/reset.sql` and running `mysql --password=PASSWORD -u ascit donut < sql/reset.sql`.
+1. Set up the tables in the prod DB. This requires removing the `donut_test` lines and the `SOURCE sql/test_data.sql` line in `sql/reset.sql` and running `mysql --password=PASSWORD -u ascit donut < sql/reset.sql`.
 2. Export and import legacy directory tables (Run `donut/modules/directory_search/utils/export_legacy.py` on legacy server and `donut/modules/directory_search/utils/import_legacy.py` on new server.)
 3. Run this SQL on the prod DB:
 ```sql
