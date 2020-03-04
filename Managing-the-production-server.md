@@ -64,3 +64,4 @@ INSERT INTO rooms (location, title, description) VALUES
 	('SAC 5a', 'Music Room', 'Music room in the SAC'), 
 	('SAC 7', 'Music Room', 'Music room in the SAC');
 ```
+4. Run donut/modules/directory_search/utils/update_ug_groups.py`
