@@ -63,5 +63,37 @@ INSERT INTO rooms (location, title, description) VALUES
 	('SAC 5', 'Music Room', 'Music room in the SAC'), 
 	('SAC 5a', 'Music Room', 'Music room in the SAC'), 
 	('SAC 7', 'Music Room', 'Music room in the SAC');
+
+INSERT INTO permissions (permission_id, permission_type, resource_name, description) VALUES
+	(1, 'Admin', 'ALL', 'Grants all other permissions -- FOR DEV ONLY'),
+	(3, 'View', 'Directory search hidden fields', 'Can view UID, birthday, phone number, and hometown'),
+	(4, 'Edit', 'Edit pages', 'Able to edit pages'),
+	(5, 'Edit', 'Upload documents', 'Able to upload documents'),
+	(8, 'View', 'BOD feedback summary', 'View a summary page of all feedback'),
+	(9, 'Edit', 'BOD feedback read', 'Mark a complaint read or unread'),
+	(10, 'Edit', 'BOD feedback emails', 'Add or remove subscribed emails from feedback'),
+	(11, 'View', 'BOD feedback emails', 'View the list of subscribed emails on feedback'),
+	(12, 'Masquerade', 'Masquerade', 'Log in as other users with their permissions'),
+	(13, 'View', 'ARC feedback summary', 'View a summary page of all feedback'),
+	(14, 'Edit', 'ARC feedback read', 'Mark a complaint read or unread'),
+	(15, 'Edit', 'ARC feedback emails', 'Add or remove subscribed emails from feedback'),
+	(16, 'View', 'ARC feedback emails', 'View the list of subscribed emails on feedback'),
+	(17, 'View', 'Donut feedback summary', 'View a summary page of all feedback'),
+	(18, 'Edit', 'Donut feedback read', 'Mark a complaint read or unread'),
+	(19, 'Edit', 'Donut feedback emails', 'Add or remove subscribed emails from feedback'),
+	(20, 'View', 'Donut feedback emails', 'View the list of subscribed emails on feedback'),
+	(21, 'Calendar', 'Avery', 'Edit Avery calendar'),
+	(22, 'Calendar', 'ASCIT', 'Edit ASCIT calendar'),
+	(23, 'Calendar', 'Bechtel', 'Edit Bechtel calendar'),
+	(24, 'Calendar', 'Blacker', 'Edit Blacker calendar'),
+	(25, 'Calendar', 'Dabney', 'Edit Dabney calendar'),
+	(26, 'Calendar', 'Fleming', 'Edit Fleming calendar'),
+	(27, 'Calendar', 'Lloyd', 'Edit Lloyd calendar'),
+	(28, 'Calendar', 'Page', 'Edit Page calendar'),
+	(29, 'Calendar', 'Ricketts', 'Edit Ricketts calendar'),
+	(30, 'Calendar', 'Ruddock', 'Edit Ruddock calendar'),
+	(31, 'Calendar', 'Other', 'Edit Other calendar'),
+	(32, 'Calendar', 'Athletics', 'Edit Athletics calendar'),
+	(33, 'Edit', 'Surveys', 'Create and manage surveys');
 ```
 4. Run `donut/modules/directory_search/utils/update_ug_groups.py`
