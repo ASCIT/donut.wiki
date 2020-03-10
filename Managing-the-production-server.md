@@ -105,7 +105,9 @@ INSERT INTO permissions (permission_id, permission_type, resource_name, descript
     CSV HEADER
 ```
 Then take that output and run `donut/modules/groups/utils/position_importer.py` 
+
 6. Run `python donut/modules/groups/utils/insert_permissions.py` to insert the permissions for each group. 
+
 7. On the legacy server,
 `sudo php /var/lib/mediawiki/maintenance/dumpBackup.php --full > full.xml` to get the mediawiki dump (aka all the ascit pages)
 Take that output, and run
