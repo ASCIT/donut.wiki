@@ -115,6 +115,7 @@ cd /var/lib/mediawiki
 
 php maintenance/dumpBackup.php --full > full.xml
 ```
-to get the mediawiki dump (aka all the ascit pages)
+to get the mediawiki dump (aka all the ascit pages).
+
 Take that output, and run
 `donut/modules/editor/utils/media_wiki_import.py`
