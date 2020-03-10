@@ -43,7 +43,7 @@ We should probably register it with a different email address when I'm no longer
 
 # Initial configuration
 
-Hopefully this should never have to be done a second time, but just in case...
+Hopefully, this should never have to be done a second time, but just in case...
 
 1. Set up the tables in the prod DB. This requires removing the `donut_test` lines and the `SOURCE sql/test_data.sql` line in `sql/reset.sql` and running `mysql --password=PASSWORD -u ascit donut < sql/reset.sql`.
 2. Export and import legacy directory tables (Run `donut/modules/directory_search/utils/export_legacy.py` on legacy server and `donut/modules/directory_search/utils/import_legacy.py` on new server.)
@@ -97,3 +97,16 @@ INSERT INTO permissions (permission_id, permission_type, resource_name, descript
 	(33, 'Edit', 'Surveys', 'Create and manage surveys');
 ```
 4. Run `donut/modules/directory_search/utils/update_ug_groups.py`
+5. On the legacy server, log onto the database, and do
+```
+    COPY (SELECT start_date, end_date,  pos_name , org_name, uid, control
+    FROM position_holders NATURAL JOIN position_titles NATURAL JOIN
+    position_organizations NATURAL JOIN inums NATURAL JOIN undergrads) group_info.csv
+    CSV HEADER
+```
+Then take that output and run `donut/modules/groups/utils/position_importer.py` 
+6. Run `python donut/modules/groups/utils/insert_permissions.py` to insert the permissions for each group. 
+7. On the legacy server,
+`sudo php /var/lib/mediawiki/maintenance/dumpBackup.php --full > full.xml` to get the mediawiki dump (aka all the ascit pages)
+Take that output, and run
+`donut/modules/editor/utils/media_wiki_import.py`
