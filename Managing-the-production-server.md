@@ -46,14 +46,12 @@ We should probably register it with a different email address when I'm no longer
 Hopefully, this should never have to be done a second time, but just in case...
 
 1. Set up the tables in the prod DB. This requires removing the `donut_test` lines and the `SOURCE sql/test_data.sql` line in `sql/reset.sql` and running `mysql --password=PASSWORD -u ascit donut < sql/reset.sql`.
+
 2. Export and import legacy directory tables (Run `donut/modules/directory_search/utils/export_legacy.py` on legacy server and `donut/modules/directory_search/utils/import_legacy.py` on new server.)
+
 3. Run this SQL on the prod DB:
 ```sql
 INSERT INTO marketplace_categories (cat_title) VALUES ('Textbooks');
-
-INSERT INTO groups(group_name, group_desc, type, newsgroups) VALUES
-('ug', 'All undergrads', 'ug-auto', 1);
-INSERT INTO positions(group_id, pos_name) VALUES ((SELECT group_id FROM groups WHERE group_name = 'ug'), 'Member');
 
 INSERT INTO rooms (location, title, description) VALUES 
 	('SAC 23', 'ASCIT Screening Room', 'A room for watching DVDs and videos'), 
@@ -96,20 +94,16 @@ INSERT INTO permissions (permission_id, permission_type, resource_name, descript
 	(32, 'Calendar', 'Athletics', 'Edit Athletics calendar'),
 	(33, 'Edit', 'Surveys', 'Create and manage surveys');
 ```
-4. Run `donut/modules/directory_search/utils/update_ug_groups.py`
-5. On the legacy server, log onto the database, and do
+
+4. On the legacy server, log onto the database, and do
 ```
-    COPY (SELECT start_date, end_date,  pos_name , org_name, uid, control
-    FROM position_holders NATURAL JOIN position_titles NATURAL JOIN
-    position_organizations NATURAL JOIN inums NATURAL JOIN undergrads) group_info.csv
-    CSV HEADER
+\copy (SELECT start_date, end_date, pos_name, org_name, uid, control FROM position_holders NATURAL JOIN position_titles NATURAL JOIN position_organizations NATURAL JOIN inums NATURAL JOIN undergrads) TO group_info.csv WITH CSV HEADER
 ```
 Then take that output and run `donut/modules/groups/utils/position_importer.py` 
 
-6. Run `python donut/modules/groups/utils/insert_permissions.py` to insert the permissions for each group. 
+5. Run `python donut/modules/groups/utils/insert_permissions.py` to insert the permissions for each group. 
 
-7. On the legacy server,
-`sudo -i`
+6. On the legacy server, `sudo -i`
 ```
 cd /var/lib/mediawiki 
 
@@ -119,3 +113,21 @@ to get the mediawiki dump (aka all the ascit pages).
 
 Take that output, and run
 `donut/modules/editor/utils/media_wiki_import.py`
+
+7. Define the `ug` group by running the following SQL on the prod DB:
+```sql
+INSERT INTO groups(group_name, group_desc, type, newsgroups) VALUES
+('ug', 'All undergrads', 'ug-auto', 1);
+SET @ug_group = (SELECT group_id FROM groups WHERE group_name = 'ug');
+INSERT INTO positions(group_id, pos_name, send, control) VALUES
+	(@ug_group, 'Member', 0, 0),
+	(@ug_group, 'Admin', 1, 1);
+INSERT INTO position_relations(pos_id_from, pos_id_to)
+SELECT
+	pos_id AS pos_id_from,
+	(SELECT pos_id FROM positions WHERE group_id = @ug_group AND pos_name = 'Admin') AS pos_id_to
+FROM positions NATURAL JOIN groups
+WHERE group_name IN ('ASCIT', 'Interhouse Committee (IHC)', 'Devteam', 'Review Committee');
+```
+
+8. Run `donut/modules/directory_search/utils/update_ug_groups.py`
