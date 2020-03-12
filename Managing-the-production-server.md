@@ -51,7 +51,8 @@ Hopefully, this should never have to be done a second time, but just in case...
 
 3. Run this SQL on the prod DB:
 ```sql
-INSERT INTO marketplace_categories (cat_title) VALUES ('Textbooks');
+INSERT INTO marketplace_categories (cat_title) 
+VALUES ('Textbooks'), ('Furniture'), ('Appliances'), ('Transportation'), ('Electronics'), ('Games'), ('Miscellaneous');
 
 INSERT INTO rooms (location, title, description) VALUES 
 	('SAC 23', 'ASCIT Screening Room', 'A room for watching DVDs and videos'), 
