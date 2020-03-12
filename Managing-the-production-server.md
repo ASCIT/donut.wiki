@@ -132,3 +132,4 @@ WHERE group_name IN ('ASCIT', 'Interhouse Committee (IHC)', 'Devteam', 'Review C
 ```
 
 8. Run `donut/modules/directory_search/utils/update_ug_groups.py`
+9. `chown -Rf www-data.www-data /home/ascit/donut/donut/modules/uploads/uploaded_files/`, since all uploads go there and the server needs to be able to insert and delete from the folder. 
