@@ -93,7 +93,15 @@ INSERT INTO permissions (permission_id, permission_type, resource_name, descript
 	(30, 'Calendar', 'Ruddock', 'Edit Ruddock calendar'),
 	(31, 'Calendar', 'Other', 'Edit Other calendar'),
 	(32, 'Calendar', 'Athletics', 'Edit Athletics calendar'),
-	(33, 'Edit', 'Surveys', 'Create and manage surveys');
+	(33, 'Edit', 'Surveys', 'Create and manage surveys'),
+	(34, 'Memberships', 'Avery', 'Manage Avery memberships'),
+	(35, 'Memberships', 'Blacker', 'Manage Blacker memberships'),
+	(36, 'Memberships', 'Dabney', 'Manage Dabney memberships'),
+	(37, 'Memberships', 'Fleming', 'Manage Fleming memberships'),
+	(38, 'Memberships', 'Lloyd', 'Manage Lloyd memberships'),
+	(39, 'Memberships', 'Page', 'Manage Page memberships'),
+	(40, 'Memberships', 'Ricketts', 'Manage Ricketts memberships'),
+	(41, 'Memberships', 'Ruddock', 'Manage Ruddock memberships');
 ```
 
 4. On the legacy server, log onto the database, and do
