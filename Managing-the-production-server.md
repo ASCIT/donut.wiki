@@ -136,7 +136,7 @@ SELECT
 	pos_id AS pos_id_from,
 	(SELECT pos_id FROM positions WHERE group_id = @ug_group AND pos_name = 'Admin') AS pos_id_to
 FROM positions NATURAL JOIN groups
-WHERE group_name IN ('ASCIT', 'Interhouse Committee (IHC)', 'Devteam', 'Review Committee');
+WHERE group_name IN ('ASCIT', 'Interhouse Committee (IHC)', 'Devteam', 'Review Committee', 'The Tech');
 ```
 
 8. Run `donut/modules/directory_search/utils/update_ug_groups.py`
