@@ -128,9 +128,9 @@ Take that output, and run
 INSERT INTO groups(group_name, group_desc, type, newsgroups) VALUES
 ('ug', 'All undergrads', 'ug-auto', 1);
 SET @ug_group = (SELECT group_id FROM groups WHERE group_name = 'ug');
-INSERT INTO positions(group_id, pos_name, send, control) VALUES
-	(@ug_group, 'Member', 0, 0),
-	(@ug_group, 'Admin', 1, 1);
+INSERT INTO positions(group_id, pos_name, send, control, receive) VALUES
+	(@ug_group, 'Member', 0, 0, 1),
+	(@ug_group, 'Admin', 1, 1, 0);
 INSERT INTO position_relations(pos_id_from, pos_id_to)
 SELECT
 	pos_id AS pos_id_from,
