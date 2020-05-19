@@ -32,7 +32,7 @@ After years of sending plaintext passwords on legacy Donut, we finally have encr
 We are using [Let's Encrypt](https://letsencrypt.org) to get those sweet sweet HTTPS certificates for free.
 HTTPS was set up initially with this command, which obtained a cert and reconfigured Apache automatically:
 ```
-sudo certbot --apache -d beta.donut.caltech.edu -m csander@caltech.edu --agree-tos
+sudo certbot --apache -d donut.caltech.edu,beta.donut.caltech.edu -m csander@caltech.edu --agree-tos
 ```
 The certificates are installed in `/etc/letsencrypt` and the Apache HTTPS config is at `/etc/apache2/sites-available/000-default-le-ssl.conf`.
 The certificate expires every 3 months, and the following command is set up as a `cron` job to renew it:
