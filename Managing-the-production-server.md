@@ -140,4 +140,18 @@ WHERE group_name IN ('ASCIT', 'Interhouse Committee (IHC)', 'Devteam', 'Review C
 ```
 
 8. Run `donut/modules/directory_search/utils/update_ug_groups.py`
-9. `chown -Rf www-data.www-data /home/ascit/donut/donut/modules/uploads/uploaded_files/`, since all uploads go there and the server needs to be able to insert and delete from the folder. 
+9. `chown -Rf www-data.www-data /home/ascit/donut/donut/modules/uploads/uploaded_files/`, since all uploads go there and the server needs to be able to insert and delete from the folder.
+
+# Backups
+
+You can use `mysqldump` to generate a backup of the database:
+```
+sudo mysqldump -u root --password=ROOT_PASSWORD donut --single-transaction --add-drop-table --result-file=donut_backup.sql
+```
+(This generates a ~600 MB SQL file containing all the `CREATE TABLE` and `INSERT` statements necessary to rebuild the database.)
+You can load this backup by piping the file into `mysql` (it may be necessary to temporarily disable foreign key constraints):
+```
+(echo "SET FOREIGN_KEY_CHECKS = 0;"; cat donut_backup.sql; echo "SET FOREIGN_KEY_CHECKS = 1;") | mysql -u root --password=ROOT_PASSWORD donut
+```
+I've also found this procedure useful for copying the contents of the prod DB to the dev DB (just import to `donut_dev` instead).
+I haven't experimented with automating this procedure.
