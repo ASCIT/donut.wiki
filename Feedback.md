@@ -1,6 +1,9 @@
 ## Functionality
 - Post feedback for BoD, ARC, Donut Devteam
 - Must be logged in or on Caltech VPN to post
+- Sends an email with link to the complaint when complaint is posted or an email is added
+- Sends an update email to all subscribed emails when a message is added to a complaint
+- Resolved complaints are hidden in summary view
 
 ## Permissions
 - `SUMMARY`: can view summary page and all complaints 
