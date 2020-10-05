@@ -2,7 +2,7 @@
 
 ## SQL
 In `donut.sql`
-`newsgroup_posts`
+### `newsgroup_posts`
 | Column | Type | Comments |
 | ------ | ---- | -------- |
 |`newsgroup_post_id`| `INT` | PK |
