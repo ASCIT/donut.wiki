@@ -20,7 +20,7 @@ In `feedback.sql`:
 |`subject` | `VARCHAR(50)`| |
 |`resolved` | `BOOLEAN` | Whether the complaint was resolved |
 |`uuid` | `BINARY(16)` | UK |
-|`org` | `INT(11)` | 1, 2, 3 corresponding to Bod, ARC, devteam|
+|`org` | `INT(11)` | 1: Bod, 2: ARC, 3: devteam|
 |`ombuds` | `BOOLEAN` | For ARC complaints only - whether the poster has asked the ombuds person|
 
 ### `complaint_messages` : messages that have been added to a complaint
