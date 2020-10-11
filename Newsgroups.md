@@ -1,5 +1,9 @@
 ## Functionality
-
+- Send email to groups like ug-2021, ASCIT, etc.
+- Checks `positions` table to see if user has position with `send, control, receive` permissions
+- column `subscribed` in `position_holders` controls whether the user is subscribed to emails to the group
+- Users can post as any position with `send` permission
+- 
 ## SQL
 In `donut.sql`
 ### `newsgroup_posts`
