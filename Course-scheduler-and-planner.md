@@ -102,6 +102,15 @@ This also prevents the same course from being added multiple times to the same y
 This also prevents the same section from being added multiple times to a user's scheduler.
 Note that `courses.year` and `courses.term` are used to determine which term's scheduler the section belongs to.
 
+## `scheduler_notes`: notes that users have added to courses
+| Column | Type | Comments |
+| ------ | ---- | -------- |
+| `user_id` | `INT` | References `members.user_id` |
+| `course_id` | `INT` | References `courses.course_id`|
+| `notes` | `TEXT` |  |
+
+`(user_id, course_id)` is used as the primary key.
+
 ## Cascading deletes
 
 Deleting from `courses` will delete corresponding `sections`.
