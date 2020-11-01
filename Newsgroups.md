@@ -3,7 +3,8 @@
 - Checks `positions` table to see if user has position with `send, control, receive` permissions
 - column `subscribed` in `position_holders` controls whether the user is subscribed to emails to the group
 - Users can post as any position with `send` permission
-- 
+- members of group can view previous messages sent
+ 
 ## SQL
 In `donut.sql`
 ### `newsgroup_posts`
