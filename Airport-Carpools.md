@@ -16,3 +16,4 @@ In `flights.sql`:
 | ------ | ---- | -------- |
 |`link` | `TEXT` | link to google spreadsheet |
 |`visible` | `BOOLEAN` | whether the sheet is visible |
+There's no PK since there is max 1 row in the table
