@@ -26,12 +26,22 @@ We have tried to make this as general as possible. For example:
 | Column | Type | Comments |
 |--------|------|----------|
 | group_id | `INT` | PK |
-| group_name | VARCHAR(64) | Distinct |
-| group_desc | VARCHAR(255) | Optional |
-| type | VARCHAR(255) | Currently, we have "house", "committee", and "ug-auto" |
-| newsgroups | BOOLEAN | Can emails be sent to this group? |
-| anyone_can_send | BOOLEAN | Can non-members send to this group? Currently only ASCIT allows this |
-| visible | BOOLEAN | Can non-members see that this group exists? |
-| admin_control_members | BOOLEAN | I don't actually think this is used, we should probably remove |
+| group_name | `VARCHAR(64)` | Distinct |
+| group_desc | `VARCHAR(255)` | Optional |
+| type | `VARCHAR(255)` | Currently, we have "house", "committee", and "ug-auto" |
+| newsgroups | `BOOLEAN` | Can emails be sent to this group? |
+| anyone_can_send | `BOOLEAN` | Can non-members send to this group? Currently only ASCIT allows this |
+| visible | `BOOLEAN` | Can non-members see that this group exists? |
+
+### positions
+
+| Column | Type | Comments |
+|--------|------|----------|
+| group_id | `INT` | Group this position belongs to |
+| pos_id | `INT` | PK |
+| pos_name | `VARCHAR(64)` | Unique per group |
+| send | `BOOLEAN` | Whether this position can send emails to group |
+| control | `BOOLEAN` | Whether this position has admin control over group (e.g. adding/removing positions) |
+| receive | `BOOLEAN` | Whether this position receives emails sent to this group |
 
 TODO
