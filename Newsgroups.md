@@ -4,7 +4,7 @@
 - column `subscribed` in `position_holders` controls whether the user is subscribed to emails to the group
 - Users can post as any position with `send` permission
 - members of group can view previous messages sent
-- TinyMCE login: caltech.donut.devteam@gmail.com
+- TinyMCE account: caltech.donut.devteam@gmail.com
 
 ## SQL
 In `donut.sql`
