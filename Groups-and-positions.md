@@ -1,4 +1,10 @@
-TODO
+The concepts of groups, positions, and position holders are used in many of Donut's features. For example, newsgroup emails are sent to all members who have a position that receives mail in the newsgroup. There is also a public "Campus Positions" page that lists all current position holders and allows users to manage the positions in the groups they control.
+
+Groups represent campus organizations, mainly houses and committees. There is no interface currently to add new groups; this requires running a SQL query on the database.
+
+Positions are the ways in which undergrads can belong to these groups, e.g. "Chair" or "Representative" for committees, "Full Member" or "President" for houses. Positions also grant different permissions, e.g. Devteam members have admin permissions and house secretaries can manage the list of house members for the directory. On the "Administrate" tab of the positions page, group admins (those with a `control` position) can add positions to their groups and add or remove position holders.
+
+Position holders are undergrads that hold a position. Each hold has optional start and end dates, and multiple undergrads can hold the same position at the same time.
 
 ## SQL tables
 
@@ -37,8 +43,8 @@ We have tried to make this as general as possible. For example:
 
 | Column | Type | Comments |
 |--------|------|----------|
-| group_id | `INT` | Group this position belongs to |
 | pos_id | `INT` | PK |
+| group_id | `INT` | Group this position belongs to |
 | pos_name | `VARCHAR(64)` | Unique per group |
 | send | `BOOLEAN` | Whether this position can send emails to group |
 | control | `BOOLEAN` | Whether this position has admin control over group (e.g. adding/removing positions) |
