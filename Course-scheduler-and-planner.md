@@ -107,7 +107,7 @@ Note that `courses.year` and `courses.term` are used to determine which term's s
 | ------ | ---- | -------- |
 | `user_id` | `INT` | References `members.user_id` |
 | `course_id` | `INT` | References `courses.course_id`|
-| `notes` | `TEXT` |  |
+| `notes` | `TEXT` | Optional |
 
 `(user_id, course_id)` is used as the primary key.
 
