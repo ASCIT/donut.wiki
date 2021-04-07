@@ -21,9 +21,9 @@ Setup your account and dev environment for the legacy site by following the READ
  * Similar to the legacy site, create an account on the server, set a temporary password, add to usergroups (gives privileges). The following is with the fictitious new user `rengrenghello`.
     ```bash
     sudo adduser rengrenghello
-    usermod -a -G devteam rengrenghello
+    sudo usermod -a -G devteam rengrenghello
     ```
- * Try logging in using the correct hostname with `ssh rengrenghello@ec2-35-162-204-135.us-west-2.compute.amazonaws.com`.
+ * Try logging in using the correct hostname with `ssh rengrenghello@donut.caltech.edu`.
  * Change your password with the `passwd` command.
  * Set up your dev environment: https://github.com/ASCIT/donut#setting-up-your-environment
  
