@@ -1,6 +1,6 @@
 > "So we ask ourselves, what are donuts? There are three types of people in this world. Those who eat the donut and leave. Those who look at the donut and wish they could eat it and leave. And those who make the donut. We make the donut. We are Donut Devteam. And so now when you are hungry, Donut Devteam will make you donuts." - Rahul Bachal
 
-The Amazon AWS EC2 instance for donut is used for the site rewrite. The account is registered with the donut email donutascit@gmail.com. Go to the AWS console and reboot the instance if Donut is down.
+The Amazon AWS EC2 instance for donut is used for the site rewrite. The account is registered with the donut email donutascit@gmail.com. Go to the AWS console and reboot the EC2 instance if Donut is down.
 
 # Notable config settings
 * It is set up in the US West (Oregon) region - also recommended by IMSS because it's new and gets regular updates as opposed to the NorCal one.
