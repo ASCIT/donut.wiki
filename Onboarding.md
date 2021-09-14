@@ -11,7 +11,7 @@ Some terminology, **Donut** refers to the production site and **Bagel** refers t
 
 ## General Onboarding
  * Add new member to Github ASCIT organization and the relevant teams
- * Add new member to Asana ASCIT organization
+ * Add new member to Asana ASCIT organization (optional)
 
 ## ~New Accounts and Privileges - Donut Legacy~
 
@@ -27,6 +27,5 @@ Some terminology, **Donut** refers to the production site and **Bagel** refers t
  * Try logging in using the correct hostname with `ssh rengrenghello@donut.caltech.edu`.
  * Change your password with the `passwd` command.
  * Add the new member to the Devteam group [on Donut](https://donut.caltech.edu/campus_positions).
- * Add your email address to the [Devteam mailing list](../Email-setup#incoming).
  * Set up your dev environment: https://github.com/ASCIT/donut#setting-up-your-environment
  
